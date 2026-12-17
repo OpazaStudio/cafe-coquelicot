@@ -35,6 +35,7 @@ const nextConfig: NextConfig = {
   ...(supabaseHost
     ? {
         images: {
+          minimumCacheTTL: 2678400,
           remotePatterns: [
             {
               protocol: "https",
